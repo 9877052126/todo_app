@@ -1,0 +1,37 @@
+name: todo_app
+description: A To-Do List App with Firestore persistence and Firebase Authentication.
+publish_to: "none"
+
+version: 1.0.0+1
+
+
+
+
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase + Firestore
+  firebase_core: ^2.32.0
+  cloud_firestore: ^4.17.5
+
+  # Calendar package
+  table_calendar: ^3.0.9
+
+  # UI
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/rdp-2.png
+
